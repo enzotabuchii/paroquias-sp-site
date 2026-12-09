@@ -25,10 +25,10 @@
 
   // ------------------------------------------------------------ mapa
   const mapa = L.map("mapa", { zoomControl: true, preferCanvas: false }).setView([-23.56, -46.64], 11);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+  // Mapa padrão do OpenStreetMap: não precisa de chave de API.
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
-    subdomains: "abcd",
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">Colaboradores do OpenStreetMap</a>',
   }).addTo(mapa);
   const grupo = L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 42, spiderfyOnMaxZoom: true });
   mapa.addLayer(grupo);

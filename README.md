@@ -50,5 +50,5 @@ python -m http.server 8000         # abra http://localhost:8000
 
 ## Créditos
 
-Dados: Arquidiocese de São Paulo. Mapa: Leaflet, OpenStreetMap e CARTO.
+Dados: Arquidiocese de São Paulo. Mapa: Leaflet e OpenStreetMap.
 Projeto independente, sem vínculo oficial com a Arquidiocese.
