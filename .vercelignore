@@ -1,0 +1,6 @@
+scripts/
+requirements.txt
+.github/
+data/geocache.json
+data/complementos.json
+README.md
