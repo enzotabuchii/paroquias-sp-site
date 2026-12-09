@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paróquias de São Paulo — Mapa da Arquidiocese</title>
+  <meta name="description" content="Mapa interativo das paróquias católicas da Arquidiocese de São Paulo, com endereço, contatos e horários de expediente. Atualizado semanalmente a partir do site arquisp.org.br.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23173d63'/><path d='M14 5h4v7h6v4h-6v11h-4V16H8v-4h6z' fill='%23f3e7c9'/></svg>">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet/MarkerCluster.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="marca">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14 3h4v7h6v4h-6v15h-4V14H8v-4h6z"/></svg>
+      <div>
+        <h1>Paróquias de São Paulo</h1>
+        <p><span class="longo">Arquidiocese de São Paulo · </span><span id="total">…</span> paróquias</p>
+      </div>
+    </div>
+    <div class="alternar" role="tablist" aria-label="Visualização">
+      <button type="button" role="tab" data-vista="lista" aria-selected="true">Lista</button>
+      <button type="button" role="tab" data-vista="mapa" aria-selected="false">Mapa</button>
+    </div>
+  </header>
+
+  <main class="app" data-vista="lista">
+    <aside class="painel">
+      <div class="filtros">
+        <label class="busca">
+          <span class="sr">Buscar</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input id="busca" type="search" placeholder="Nome, bairro, endereço, padre…" autocomplete="off">
+        </label>
+        <div class="linha">
+          <select id="f-regiao" aria-label="Região episcopal"><option value="">Todas as regiões</option></select>
+          <select id="f-decanato" aria-label="Decanato"><option value="">Todos os decanatos</option></select>
+        </div>
+        <div class="linha">
+          <select id="f-ordem" aria-label="Ordem ou congregação"><option value="">Qualquer clero</option></select>
+          <button type="button" id="perto" class="botao">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7"/></svg>
+            Perto de mim
+          </button>
+        </div>
+        <div class="legenda" id="legenda"></div>
+      </div>
+      <p class="contagem" id="contagem" aria-live="polite"></p>
+      <ol class="lista" id="lista"></ol>
+    </aside>
+
+    <section class="mapa-wrap">
+      <div id="mapa" aria-label="Mapa das paróquias"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    Dados de <a id="fonte" href="https://arquisp.org.br/paroquias/" target="_blank" rel="noopener">arquisp.org.br</a>,
+    atualizados automaticamente toda semana. Última coleta: <span id="atualizado">…</span>.
+    Projeto independente, sem vínculo oficial com a Arquidiocese.
+  </footer>
+
+  <template id="tpl-detalhe">
+    <article class="detalhe">
+      <img class="foto" alt="" loading="lazy">
+      <div class="corpo">
+        <span class="etiqueta"></span>
+        <h2></h2>
+        <dl></dl>
+        <div class="acoes"></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="assets/vendor/leaflet/leaflet.markercluster.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

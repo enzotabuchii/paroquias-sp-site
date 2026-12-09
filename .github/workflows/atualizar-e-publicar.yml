@@ -1,0 +1,72 @@
+name: Atualizar dados e publicar site
+
+on:
+  schedule:
+    - cron: "23 9 * * 1"   # toda segunda-feira, 06:23 no horário de Brasília
+  workflow_dispatch:
+    inputs:
+      tudo:
+        description: "Baixar todas as páginas de novo (ignorar cache)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: paroquias
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Coletar paróquias do arquisp.org.br
+        run: python scripts/coletar.py ${{ inputs.tudo && '--tudo' || '' }}
+      - name: Salvar alterações
+        run: |
+          git config user.name "Enzo Seiji Delgado Tabuchi"
+          git config user.email "158285125+enzotabuchii@users.noreply.github.com"
+          git add data/
+          # Só faz commit se algo além da data da coleta mudou
+          if git diff --cached --numstat | grep -v -E '^1\s+1\s+data/paroquias.json$' | grep -q .; then
+            git commit -m "Atualiza dados das paróquias ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "Nenhuma mudança nos dados."
+            git reset -q --hard
+          fi
+
+  publicar:
+    needs: atualizar
+    if: always() && needs.atualizar.result != 'failure' && needs.atualizar.result != 'cancelled'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - name: Montar pasta do site
+        run: |
+          mkdir _site
+          cp -r index.html assets data _site/
+          rm -f _site/data/geocache.json _site/data/complementos.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
