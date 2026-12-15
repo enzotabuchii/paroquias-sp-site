@@ -1,6 +1,6 @@
 {
  "fonte": "https://arquisp.org.br/paroquias/",
- "atualizado_em": "2026-12-09T18:34:18+00:00",
+ "atualizado_em": "2026-12-15T06:52:11+00:00",
  "total": 311,
  "paroquias": [
   {
@@ -26,8 +26,8 @@
     "(11) 2753-1273"
    ],
    "email": "paroquiaicmaria@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Rodolfo Pirani"
+   "bairro": "Jardim Rodolfo Pirani",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12390,
@@ -60,9 +60,9 @@
    "redes": [
     "https://instagram.com/paroquiajrsp"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Agostinianos (OSA)",
-   "bairro": "Jardim Satélite Santa Bárbara"
+   "bairro": "Jardim Satélite Santa Bárbara",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12092,
@@ -87,9 +87,9 @@
     "(11) 2721-9515"
    ],
    "email": "panosa.novayork@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Comunidade Missionária Providência Santíssima (MPS)",
-   "bairro": "Vila Nova York"
+   "bairro": "Vila Nova York",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12341,
@@ -125,9 +125,9 @@
     "https://www.facebook.com/Paroquianossasenhoradasflores",
     "https://www.instagram.com/paroquianossasenhoradasflores/"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Verbo Divino (SVD)",
-   "bairro": "Parque das Flores"
+   "bairro": "Parque das Flores",
+   "coord_origem": "arquisp"
   },
   {
    "id": 19003,
@@ -159,9 +159,9 @@
    "redes": [
     "https://instagram.com/nsciguatemi"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Teatinos (CR)",
-   "bairro": "Jardim Roseli"
+   "bairro": "Jardim Roseli",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12098,
@@ -186,9 +186,9 @@
     "(11) 2707-3733"
    ],
    "email": "psface@uol.com.br",
-   "coord_origem": "arquisp",
    "ordem": "Comunidade Missionária Providência Santíssima (MPS)",
-   "bairro": "Jardim Aricanduva"
+   "bairro": "Jardim Aricanduva",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12380,
@@ -224,9 +224,9 @@
     "https://www.facebook.com/paroquiasantateresadecalcuta",
     "https://www.instagram.com/stcalcuta/"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Espiritanos (CSSp)",
-   "bairro": "Jardim Arantes"
+   "bairro": "Jardim Arantes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12394,
@@ -263,8 +263,8 @@
     "https://www.facebook.com/santoandreapostolojd",
     "https://instagram.com/paroquiasantoandreapostolo"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Santo André"
+   "bairro": "Jardim Santo André",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12378,
@@ -291,8 +291,8 @@
    ],
    "email": "paroquiasstrindade@gmail.com",
    "site": "https://www.santissimatrindadesp.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Alto Alegre"
+   "bairro": "Jardim Alto Alegre",
+   "coord_origem": "arquisp"
   },
   {
    "id": 18781,
@@ -331,9 +331,9 @@
    "redes": [
     "https://instagram.com/paroquiasaogasparbertoni.css"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Estigmatinos (CSS)",
-   "bairro": "Parque São Rafael"
+   "bairro": "Parque São Rafael",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12369,
@@ -397,9 +397,9 @@
    ],
    "email": "prqsaojoaobatista@gmail.com",
    "site": "http://portal.sjbatista.org.br",
-   "coord_origem": "arquisp",
    "ordem": "Salvatorianos (SDS)",
-   "bairro": "Jardim Colonial"
+   "bairro": "Jardim Colonial",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12388,
@@ -423,9 +423,9 @@
     "(11) 2012-8984"
    ],
    "email": "parsamar7@hotmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Verbo Divino (SVD)",
-   "bairro": "Parque São Rafael"
+   "bairro": "Parque São Rafael",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12372,
@@ -447,8 +447,8 @@
    "telefones": [
     "(11) 3384-4597"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Cidade São Mateus"
+   "bairro": "Cidade São Mateus",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12397,
@@ -473,9 +473,9 @@
     "(11) 2736-2248"
    ],
    "email": "psma7@hotmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Missionários do Sagrado Coração (MSC)",
-   "bairro": "Jardim da Conquista"
+   "bairro": "Jardim da Conquista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12384,
@@ -500,9 +500,9 @@
     "(11) 2725-1398"
    ],
    "email": "apostolo4@uol.com.br",
-   "coord_origem": "arquisp",
    "ordem": "Verbo Divino (SVD)",
-   "bairro": "Jardim IV Centenário"
+   "bairro": "Jardim IV Centenário",
+   "coord_origem": "arquisp"
   },
   {
    "id": 11986,
@@ -528,8 +528,8 @@
     "(11) 2115-4864"
    ],
    "email": "paroquianatividadedosenhor@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Guarani"
+   "bairro": "Vila Guarani",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12269,
@@ -554,8 +554,8 @@
     "(11) 2211-7155"
    ],
    "email": "ecclesiaemater@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Ema"
+   "bairro": "Vila Ema",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12094,
@@ -579,8 +579,8 @@
     "(11) 2917-1167"
    ],
    "email": "paroquia.nsgracas@terra.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Califórnia"
+   "bairro": "Vila Califórnia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 11987,
@@ -620,9 +620,9 @@
     "https://m.facebook.com/NSCARMOVA/",
     "https://instagram.com/parnsracarmo"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Oblatos de Maria Imaculada (OMI)",
-   "bairro": "Vila Alpina"
+   "bairro": "Vila Alpina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12271,
@@ -646,8 +646,8 @@
     "(11) 2216-2779"
    ],
    "email": "socorroperpetuo@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Chácara Mafalda"
+   "bairro": "Chácara Mafalda",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12097,
@@ -675,8 +675,8 @@
    ],
    "email": "p.s.bernadette@uol.com.br",
    "site": "https://paroquiasantabernadette.org/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila IVG"
+   "bairro": "Vila IVG",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12278,
@@ -702,8 +702,8 @@
     "(11) 2216-1867"
    ],
    "email": "santaclarasetorguarani@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Santa Clara"
+   "bairro": "Vila Santa Clara",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12289,
@@ -739,9 +739,9 @@
     "https://www.facebook.com/Rosalima4",
     "https://instagram.com/limaparoquiasantarosade"
    ],
-   "coord_origem": "arquisp",
    "observacao": "O site informa a data 17/01/1908, que parece erro de digitação; data omitida.",
-   "bairro": "Vila Industrial"
+   "bairro": "Vila Industrial",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12274,
@@ -766,8 +766,8 @@
    ],
    "email": "paroquiasantoantoniodepadua@hotmail.com.br",
    "site": "http://www.paroquiastoantonio.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Chácara Mafalda"
+   "bairro": "Chácara Mafalda",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12287,
@@ -791,9 +791,9 @@
     "(11) 2211-6817"
    ],
    "email": "paroquiasaofilipeneri@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Oratorianos (Congregação do Oratório)",
-   "bairro": "Parque São Lucas"
+   "bairro": "Parque São Lucas",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12284,
@@ -819,8 +819,8 @@
    ],
    "email": "secretaria@saopedro.org.br",
    "site": "https://saopedro.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Independência"
+   "bairro": "Jardim Independência",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12290,
@@ -844,8 +844,8 @@
     "(11) 2143-1546"
    ],
    "email": "spedro29@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Industrial"
+   "bairro": "Vila Industrial",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12265,
@@ -871,8 +871,8 @@
     "(11) 2965-5333"
    ],
    "email": "pstaluziaspiox@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Regente Feijó"
+   "bairro": "Vila Regente Feijó",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12157,
@@ -896,8 +896,8 @@
    ],
    "email": "nosa_fe@yahoo.com.br",
    "site": "https://nsaparecidadosferroviarios.blogspot.com/",
-   "coord_origem": "arquisp",
-   "bairro": "Mooca"
+   "bairro": "Mooca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12148,
@@ -924,8 +924,8 @@
    ],
    "email": "secretaria@senhoradelourdes.org.br",
    "site": "http://senhoradelourdes.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Quarta Parada"
+   "bairro": "Quarta Parada",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12152,
@@ -965,9 +965,9 @@
     "https://www.facebook.com/nsbcparoquiaoficial?mibextid=ZbWKwL",
     "https://www.instagram.com/nsbc_paroquia"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Estigmatinos (CSS)",
-   "bairro": "Mooca"
+   "bairro": "Mooca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12145,
@@ -993,8 +993,8 @@
     "(11) 2693-7985"
    ],
    "site": "https://arquisp.org.br/regiao-belem/paroquia-santa-rita-de-cassia-pari/paritacassia@terra.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Pari"
+   "bairro": "Pari",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12149,
@@ -1032,8 +1032,8 @@
     "https://www.instagram.com/igrejasaocarlosborromeu/",
     "https://www.facebook.com/igrejasaocarlos"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Belenzinho"
+   "bairro": "Belenzinho",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12155,
@@ -1063,8 +1063,8 @@
    "redes": [
     "https://www.facebook.com/saocarlosbvp"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Prudente"
+   "bairro": "Vila Prudente",
+   "coord_origem": "arquisp"
   },
   {
    "id": 11876,
@@ -1111,8 +1111,8 @@
     "https://web.facebook.com/paroquiasaojosedobelem",
     "https://instagram.com/paroquiasaojosedobelem"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Belenzinho"
+   "bairro": "Belenzinho",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12143,
@@ -1144,8 +1144,8 @@
    "redes": [
     "https://web.facebook.com/paroquiasaojoaobatistadobras1"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Brás"
+   "bairro": "Brás",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12151,
@@ -1179,8 +1179,8 @@
     "https://www.facebook.com/OArcanjoNoAr",
     "https://www.instagram.com/padrejulio.lancellotti/"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Mooca"
+   "bairro": "Mooca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12146,
@@ -1215,9 +1215,9 @@
    ],
    "email": "paroapostolo4@gmail.com",
    "site": "http://paroquiasaopaulo.org/",
-   "coord_origem": "arquisp",
    "ordem": "Carmelitas Descalços (OCD)",
-   "bairro": "Mooca"
+   "bairro": "Mooca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12153,
@@ -1244,9 +1244,9 @@
     "(11) 2965-0425"
    ],
    "email": "igrejasaopedro@ig.com.br",
-   "coord_origem": "arquisp",
    "ordem": "Estigmatinos (CSS)",
-   "bairro": "Vila Oratório"
+   "bairro": "Vila Oratório",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12144,
@@ -1284,9 +1284,9 @@
     "https://www.facebook.com/paroquiasaorafaelmooca?mibextid=ZbWKwL",
     "https://www.instagram.com/paroquiasaorafaelmoocasp?igsh=MTM5ZDF2c2xsNzhvNg=="
    ],
-   "coord_origem": "arquisp",
    "ordem": "Barnabitas (CRSP)",
-   "bairro": "Mooca"
+   "bairro": "Mooca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12182,
@@ -1332,8 +1332,8 @@
     "https://www.facebook.com/cejsantamarina",
     "https://instagram.com/santamarinacej"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Carrão"
+   "bairro": "Vila Carrão",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12165,
@@ -1363,9 +1363,9 @@
     "(11) 2295-1685"
    ],
    "email": "cristoreisp@uol.com.br",
-   "coord_origem": "arquisp",
    "ordem": "Verbo Divino (SVD)",
-   "bairro": "Tatuapé"
+   "bairro": "Tatuapé",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12195,
@@ -1390,8 +1390,8 @@
     "(11) 2036-8472"
    ],
    "email": "nsa2011@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Carrão"
+   "bairro": "Vila Carrão",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12171,
@@ -1425,8 +1425,8 @@
    ],
    "email": "Email: pns.conceicao@outlook.com",
    "site": "https://nossasenhoradaconceicao.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Cidade Mãe do Céu"
+   "bairro": "Cidade Mãe do Céu",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12166,
@@ -1465,8 +1465,8 @@
     "https://www.facebook.com/ParoquiaNossaSenhoraDoBomParto?mibextid=LQQJ4d",
     "https://www.instagram.com/nossasenhoradobomparto_tatuape"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Gomes Cardim"
+   "bairro": "Vila Gomes Cardim",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12181,
@@ -1495,9 +1495,9 @@
    ],
    "email": "secretaria@santuariodemaria.com.br",
    "site": "http://www.santuariodemaria.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Missionários do Sagrado Coração (MSC)",
-   "bairro": "Vila Formosa"
+   "bairro": "Vila Formosa",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12194,
@@ -1533,8 +1533,8 @@
     "https://www.facebook.com/profile.php?id=100064643471634",
     "https://instagram.com/sagradafamiliavc"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Carrão"
+   "bairro": "Vila Carrão",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12192,
@@ -1580,8 +1580,8 @@
     "https://www.facebook.com/isabelrainhasp/",
     "https://www.instagram.com/isabelrainhasp/"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Santa Isabel"
+   "bairro": "Vila Santa Isabel",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12176,
@@ -1611,9 +1611,9 @@
     "(11) 2097-5493"
    ],
    "email": "paroquiasantoantoniodelisboa@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Palotinos (SAC)",
-   "bairro": "Vila Gomes Cardim"
+   "bairro": "Vila Gomes Cardim",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12173,
@@ -1650,8 +1650,8 @@
     "https://www.facebook.com/saobeneditodasvitorias/",
     "https://www.instagram.com/saobeneditodasvitorias"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Formosa"
+   "bairro": "Vila Formosa",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12169,
@@ -1677,8 +1677,8 @@
     "(11) 2294-0288"
    ],
    "email": "psjosedomaranhao@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Maranhão"
+   "bairro": "Maranhão",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12177,
@@ -1705,8 +1705,8 @@
    ],
    "email": "secretariabelem@hotmail.com",
    "site": "http://www.psjb.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Chácara Califórnia"
+   "bairro": "Chácara Califórnia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12180,
@@ -1729,8 +1729,8 @@
     "(11) 2296-5635"
    ],
    "email": "psjttatuape@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Gomes Cardim"
+   "bairro": "Vila Gomes Cardim",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12175,
@@ -1756,8 +1756,8 @@
     "(11) 2673-1060"
    ],
    "email": "svpallotti@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Antonina"
+   "bairro": "Vila Antonina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12356,
@@ -1794,8 +1794,8 @@
     "https://www.facebook.com/profile.php?id=100091801285340&mibextid=ZbWKwL",
     "https://www.instagram.com/pardivino2005?igsh=N2VidmdjdzZkMTVv"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Conj. Hab. Teotônio Vilela"
+   "bairro": "Conj. Hab. Teotônio Vilela",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12358,
@@ -1819,8 +1819,8 @@
     "(11) 2011-8131"
    ],
    "email": "imaculadaconceicao.paroqui@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Sapopemba"
+   "bairro": "Jardim Sapopemba",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12306,
@@ -1855,8 +1855,8 @@
     "https://www.facebook.com/paroquiameninodeusjdvilaformosa",
     "https://www.instagram.com/paroquiameninodeussp/"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Vila Formosa"
+   "bairro": "Jardim Vila Formosa",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12315,
@@ -1882,9 +1882,9 @@
    ],
    "email": "credesp@yahoo.com.br",
    "site": "http://www.paroesperanca.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Redentoristas (C.Ss.R.)",
-   "bairro": "Parque dos Bancários"
+   "bairro": "Parque dos Bancários",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12329,
@@ -1908,8 +1908,8 @@
     "(11) 2703-2175"
    ],
    "email": "sparnsgelba@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Renato"
+   "bairro": "Vila Renato",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12366,
@@ -1943,8 +1943,8 @@
     "https://www.facebook.com/nsdasgracasva?mibextid=LQQJ4d",
     "https://www.instagram.com/nsdasgracasva"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Antonieta"
+   "bairro": "Vila Antonieta",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12308,
@@ -1971,9 +1971,9 @@
    ],
    "email": "secretaria@santuarionsf.com.br",
    "site": "http://santuarionsf.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Capuchinhos (OFMCap)",
-   "bairro": "Vila Tolstoi"
+   "bairro": "Vila Tolstoi",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12363,
@@ -2010,8 +2010,8 @@
     "https://www.facebook.com/paroquiasantaadelia.adelia",
     "https://instagram.com/prstaadelia"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Santa Adélia"
+   "bairro": "Jardim Santa Adélia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12364,
@@ -2037,8 +2037,8 @@
     "(11) 2724-5884"
    ],
    "email": "santacruz.paroquia@terra.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Nice"
+   "bairro": "Jardim Nice",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12311,
@@ -2062,8 +2062,8 @@
     "(11) 2703-4831"
    ],
    "email": "jarcanjos@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Santa Madalena"
+   "bairro": "Parque Santa Madalena",
+   "coord_origem": "arquisp"
   },
   {
    "id": 18997,
@@ -2098,9 +2098,9 @@
    "redes": [
     "https://instagram.com/par.saojoaopauloii"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Espiritanos (CSSp)",
-   "bairro": "Jardim Planalto"
+   "bairro": "Jardim Planalto",
+   "coord_origem": "arquisp"
   },
   {
    "id": 12332,
@@ -2123,9 +2123,9 @@
     "(11) 2962-6560"
    ],
    "email": "saosebastiaocomunidade1@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Combonianos (MCCJ)",
-   "bairro": "Fazenda da Juta"
+   "bairro": "Fazenda da Juta",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16451,
@@ -2162,8 +2162,8 @@
    "redes": [
     "https://www.youtube.com/bjpassos6"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Nossa Senhora do Ó"
+   "bairro": "Nossa Senhora do Ó",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16408,
@@ -2188,8 +2188,8 @@
     "(11) 3971-3034"
    ],
    "email": "pnscomunidades@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Conj. Hab. Brigadeiro Eduardo Gomes"
+   "bairro": "Conj. Hab. Brigadeiro Eduardo Gomes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16423,
@@ -2219,8 +2219,8 @@
    "redes": [
     "https://instagram.com/nsazatt"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Zatt"
+   "bairro": "Vila Zatt",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16439,
@@ -2249,8 +2249,8 @@
    "redes": [
     "http://nicolasnovaes.wix.com/nsdores#!"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Sítio Morro Grande"
+   "bairro": "Sítio Morro Grande",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16432,
@@ -2276,8 +2276,8 @@
    ],
    "email": "contato@fatimavilabonilha.com.br",
    "site": "https://fatimavilabonilha.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Bonilha"
+   "bairro": "Vila Bonilha",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16445,
@@ -2300,8 +2300,8 @@
     "(11) 3974-7204"
    ],
    "email": "nossasenhoradoretiro@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Cidade Pirituba"
+   "bairro": "Jardim Cidade Pirituba",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16507,
@@ -2327,8 +2327,8 @@
    ],
    "email": "strita7@terra.com.br",
    "site": "https://acsantarita.webnode.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Progresso"
+   "bairro": "Vila Progresso",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16457,
@@ -2350,8 +2350,8 @@
    "telefones": [
     "(11) 3971-4836"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Sydney"
+   "bairro": "Jardim Sydney",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16474,
@@ -2378,9 +2378,9 @@
    ],
    "email": "paroquiasjudastadeu@gmail.com",
    "site": "https://sjt28.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Oblatos de Maria Imaculada (OMI)",
-   "bairro": "Vila Miriam"
+   "bairro": "Vila Miriam",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16478,
@@ -2406,8 +2406,8 @@
    ],
    "email": "slg21@ig.com.br",
    "site": "http://www.slg21.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Pereira Barreto"
+   "bairro": "Vila Pereira Barreto",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16434,
@@ -2429,8 +2429,8 @@
     "(11) 3941-1865"
    ],
    "email": "paroquiamaeerainha@uol.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Panamericano"
+   "bairro": "Parque Panamericano",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16427,
@@ -2460,9 +2460,9 @@
    ],
    "email": "paroquiadojaragua@gmail.com",
    "site": "http://www.nossasenhoradaconceicao.com/",
-   "coord_origem": "arquisp",
    "ordem": "Padres de Schoenstatt (ISch)",
-   "bairro": "Jaraguá"
+   "bairro": "Jaraguá",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16441,
@@ -2483,8 +2483,8 @@
     "(11) 3942-0493"
    ],
    "email": "nossasenhoradapazparoquia@gmail.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Santa Lucrécia"
+   "bairro": "Jardim Santa Lucrécia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 15478,
@@ -2511,9 +2511,9 @@
    ],
    "email": "secretaria@santarosadelimaperus.com.br",
    "site": "http://www.santarosadelimaperus.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Monfortinos (SMM)",
-   "bairro": "Perus"
+   "bairro": "Perus",
+   "coord_origem": "arquisp"
   },
   {
    "id": 19000,
@@ -2541,9 +2541,9 @@
    "redes": [
     "https://instagram.com/pstoantoniopadua"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Teatinos (CR)",
-   "bairro": "Parque Nações Unidas"
+   "bairro": "Parque Nações Unidas",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16436,
@@ -2566,9 +2566,9 @@
     "(11) 3975-2569"
    ],
    "email": "pnscomunidades@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Espiritanos (CSSp)",
-   "bairro": "Conj. Hab. Recanto dos Humildes (Perus)"
+   "bairro": "Conj. Hab. Recanto dos Humildes (Perus)",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16472,
@@ -2585,8 +2585,8 @@
     "(11) 3917-2423"
    ],
    "email": "saojose.perus@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Russo (Perus)"
+   "bairro": "Jardim Russo (Perus)",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16476,
@@ -2607,8 +2607,8 @@
     "(11) 3942-0493"
    ],
    "email": "nossasenhoradapazparoquia@gmail.com.br",
-   "coord_origem": "arquisp",
-   "observacao": "A página desta paróquia no site da arquidiocese repete os dados da Paróquia N. Sra. da Paz (Jd. Santa Lucrécia); dados não disponíveis."
+   "observacao": "A página desta paróquia no site da arquidiocese repete os dados da Paróquia N. Sra. da Paz (Jd. Santa Lucrécia); dados não disponíveis.",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16484,
@@ -2632,9 +2632,9 @@
     "(11) 3941-1868"
    ],
    "email": "pnscomunidades@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Monfortinos (SMM)",
-   "bairro": "Jardim Rincão"
+   "bairro": "Jardim Rincão",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16511,
@@ -2657,8 +2657,8 @@
     "(11) 3921-0548"
    ],
    "email": "jesusbom@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Carumbé"
+   "bairro": "Jardim Carumbé",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16412,
@@ -2683,8 +2683,8 @@
     "(11) 3851-7941"
    ],
    "email": "parespiritosanto@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Penteado"
+   "bairro": "Vila Penteado",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16416,
@@ -2701,8 +2701,8 @@
    "fundacao": "1992-12-12",
    "decanato": "São Filipe",
    "endereco": "Rua Pasqual D'Amore, 23 Jardim Princesa",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Princesa"
+   "bairro": "Jardim Princesa",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16418,
@@ -2727,8 +2727,8 @@
     "(11) 3851-1908"
    ],
    "email": "secretaria@paroquiansaparecidavs.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Francos"
+   "bairro": "Vila Francos",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16425,
@@ -2764,8 +2764,8 @@
     "https://www.facebook.com/NossaSenhoradasGracasvnc/?locale=pt_BR",
     "https://www.instagram.com/nsgracas_vnc/?igsh=MW9vNnNtZHIybnoyMA%3D%3D"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila dos Andrades"
+   "bairro": "Vila dos Andrades",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16443,
@@ -2786,8 +2786,8 @@
    ],
    "email": "fatimadionisia@gmail.com",
    "site": "http://www.fatimadionisia.org/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Dionísia"
+   "bairro": "Vila Dionísia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16447,
@@ -2812,8 +2812,8 @@
    ],
    "email": "sagradafamilia_antartica@yahoo.com.br",
    "site": "http://www.paroquiasagradafamilia.net/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Peri"
+   "bairro": "Jardim Peri",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16455,
@@ -2834,8 +2834,8 @@
     "(11) 3859-4370"
    ],
    "email": "pcrpa@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Santa Cruz"
+   "bairro": "Jardim Santa Cruz",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16509,
@@ -2859,8 +2859,8 @@
    ],
    "email": "par.sterezinha@bol.com.br",
    "site": "https://paroquiaterezinhabrasilandia.blogspot.com/p/paroquia-rede-de-comunidades.html",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Teresinha"
+   "bairro": "Vila Teresinha",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16420,
@@ -2890,8 +2890,8 @@
    "redes": [
     "https://www.instagram.com/igrejadezincosantosapostolos/"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Maracanã"
+   "bairro": "Jardim Maracanã",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16502,
@@ -2912,8 +2912,8 @@
     "(11) 3921-3455"
    ],
    "email": "saofranciscoguarani@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Guarani"
+   "bairro": "Jardim Guarani",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16513,
@@ -2933,9 +2933,9 @@
    ],
    "email": "saojosedamasceno@ig.com.br",
    "site": "https://saojosedamasceno.blogspot.com/",
-   "coord_origem": "arquisp",
    "ordem": "Sociedade das Vocações (SV)",
-   "bairro": "Jardim Damasceno"
+   "bairro": "Jardim Damasceno",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16488,
@@ -2960,8 +2960,8 @@
     "(11) 3931-4001"
    ],
    "email": "secretaria.nsmd@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Albertina"
+   "bairro": "Vila Albertina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16430,
@@ -2987,8 +2987,8 @@
    ],
    "email": "par.n.sra.o@uol.com.br",
    "site": "https://nossasenhoradoo.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Freguesia do Ó"
+   "bairro": "Freguesia do Ó",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16453,
@@ -3012,8 +3012,8 @@
     "(11) 3975-2569"
    ],
    "email": "pnscomunidades@gmail.com",
-   "coord_origem": "arquisp",
-   "observacao": "A página desta paróquia no site da arquidiocese repete os dados da Paróquia N. Sra. do Carmo (Cruz das Almas); dados não disponíveis."
+   "observacao": "A página desta paróquia no site da arquidiocese repete os dados da Paróquia N. Sra. do Carmo (Cruz das Almas); dados não disponíveis.",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16499,
@@ -3038,8 +3038,8 @@
     "(11) 3975-2569"
    ],
    "email": "pnscomunidades@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Brasilândia"
+   "bairro": "Vila Brasilândia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16490,
@@ -3061,8 +3061,8 @@
     "(11) 3924-0515"
    ],
    "email": "santacruz.itaberaba@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Itaberaba"
+   "bairro": "Itaberaba",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16449,
@@ -3080,8 +3080,8 @@
     "(11) 3936-2341"
    ],
    "email": "paroquiasantaisabel.luzia@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Primavera"
+   "bairro": "Jardim Primavera",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16459,
@@ -3106,8 +3106,8 @@
     "(11) 3921-6046"
    ],
    "email": "paroquiasantoantonio54@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Itaberaba"
+   "bairro": "Itaberaba",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16470,
@@ -3133,8 +3133,8 @@
    ],
    "email": "secretariaparoquial@uol.com.br",
    "site": "https://paroquiadolimao.com/",
-   "coord_origem": "arquisp",
-   "bairro": "Limão"
+   "bairro": "Limão",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16493,
@@ -3160,9 +3160,9 @@
    ],
    "email": "secsaojose@hotmail.com",
    "site": "https://www.psj19.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Padres Cavanis (CSCh)",
-   "bairro": "Vila Palmeira"
+   "bairro": "Vila Palmeira",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16495,
@@ -3188,8 +3188,8 @@
    ],
    "email": "secretaria@paroquiaslg.com.br",
    "site": "http://saoluizgonzaga.no.comunidades.net/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Santa Maria"
+   "bairro": "Vila Santa Maria",
+   "coord_origem": "arquisp"
   },
   {
    "id": 16497,
@@ -3214,9 +3214,9 @@
    ],
    "email": "secretaria@paroquiaslg.com.br",
    "site": "http://saoluizgonzaga.no.comunidades.net/",
-   "coord_origem": "arquisp",
    "observacao": "O site da arquidiocese mostra o endereço da Paróquia São Luiz Gonzaga (Vila Santa Maria) nesta página; endereço omitido.",
-   "bairro": "Vila Prado"
+   "bairro": "Vila Prado",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17168,
@@ -3242,8 +3242,8 @@
     "(11) 2946-0634"
    ],
    "email": "secretaria_pna@terra.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Arapuá"
+   "bairro": "Vila Arapuá",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17238,
@@ -3267,8 +3267,8 @@
    ],
    "email": "pnsmj@hotmail.com",
    "site": "http://www.maedejesus.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Celeste"
+   "bairro": "Jardim Celeste",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17175,
@@ -3296,9 +3296,9 @@
    ],
    "email": "paroquiamerces@gmail.com",
    "site": "https://paroquiamercessp.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Mercedários",
-   "bairro": "Vila das Mercês"
+   "bairro": "Vila das Mercês",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17236,
@@ -3325,8 +3325,8 @@
     "(11) 2946-1697"
    ],
    "email": "pnsf2014@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Maria Estela"
+   "bairro": "Jardim Maria Estela",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17224,
@@ -3352,9 +3352,9 @@
    ],
    "email": "sparsfamilia@uol.com.br",
    "site": "http://sagradafamiliaop.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Dominicanos (OP)",
-   "bairro": "Jardim da Saúde"
+   "bairro": "Jardim da Saúde",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17191,
@@ -3380,8 +3380,8 @@
     "(11) 2264-2855"
    ],
    "email": "pstacristina@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Bristol"
+   "bairro": "Parque Bristol",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17177,
@@ -3409,9 +3409,9 @@
    ],
    "email": "secretaria@santuariosantaedwiges.org.br",
    "site": "https://santuariosantaedwiges.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Oblatos de São José (OSJ)",
-   "bairro": "Sacomã"
+   "bairro": "Sacomã",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17179,
@@ -3437,8 +3437,8 @@
     "(11) 9440-0287"
    ],
    "email": "santapaulinaheliopolis@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Heliópolis"
+   "bairro": "Heliópolis",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17197,
@@ -3469,8 +3469,8 @@
    ],
    "email": "secretaria@santaangela.com.br",
    "site": "https://santaangela.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Morais"
+   "bairro": "Vila Morais",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17234,
@@ -3495,8 +3495,8 @@
     "(11) 5077-3283"
    ],
    "email": "paroquia.santoafonso@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Água Funda"
+   "bairro": "Água Funda",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17201,
@@ -3520,8 +3520,8 @@
     "(11) 2334-2433"
    ],
    "email": "paroquiasantoagnelo@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Liviero"
+   "bairro": "Vila Liviero",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17231,
@@ -3545,8 +3545,8 @@
     "(11) 2331-1469"
    ],
    "email": "parsbclaraval@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Liviero"
+   "bairro": "Vila Liviero",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17244,
@@ -3573,8 +3573,8 @@
    "redes": [
     "https://www.facebook.com/paroquiasfranciscodesales/"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Vila Gumercindo"
+   "bairro": "Vila Gumercindo",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17187,
@@ -3599,8 +3599,8 @@
     "(11) 2679-1766"
    ],
    "email": "psaojoaoclimaco@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "São João Clímaco"
+   "bairro": "São João Clímaco",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17185,
@@ -3627,8 +3627,8 @@
    ],
    "email": "ssecretariasvp@terra.com.br",
    "site": "https://paroquiasaovicentedepaulo.com/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Moinho Velho"
+   "bairro": "Vila Moinho Velho",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17162,
@@ -3654,8 +3654,8 @@
    ],
    "email": "spimaculadaconceicaoi@terra.com.br",
    "site": "https://imaculadaipiranga.org/",
-   "coord_origem": "arquisp",
-   "bairro": "Ipiranga"
+   "bairro": "Ipiranga",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17164,
@@ -3682,8 +3682,8 @@
    ],
    "email": "atendimento@aparecidaipiranga.com.br",
    "site": "https://aparecidaipiranga.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Ipiranga"
+   "bairro": "Ipiranga",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17195,
@@ -3709,9 +3709,9 @@
    ],
    "email": "paroquiarainhadosapostolos@uol.com.br",
    "site": "https://nsrarainha.wordpress.com/",
-   "coord_origem": "arquisp",
    "ordem": "Palotinos (SAC)",
-   "bairro": "Vila Monumento"
+   "bairro": "Vila Monumento",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17282,
@@ -3741,9 +3741,9 @@
    "redes": [
     "https://www.instagram.com/nsgloria.vb/"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Basilianos (OSBM)",
-   "bairro": "Vila Bela"
+   "bairro": "Vila Bela",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17257,
@@ -3780,9 +3780,9 @@
    ],
    "email": "paroquia.nossasenhoradasdores@gmail.com",
    "site": "https://www.nossasenhoradasdores.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Servos de Maria (OSM)",
-   "bairro": "Ipiranga"
+   "bairro": "Ipiranga",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17271,
@@ -3808,8 +3808,8 @@
    ],
    "email": "pns.siao@hotmail.com",
    "site": "http://psiao.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Dom Pedro I"
+   "bairro": "Vila Dom Pedro I",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17281,
@@ -3838,8 +3838,8 @@
    "redes": [
     "https://www.instagram.com/pnspilar/"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Parque Sevilha"
+   "bairro": "Parque Sevilha",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17189,
@@ -3866,8 +3866,8 @@
    ],
    "email": "igrejasantacandida@uol.com.br",
    "site": "https://www.paroquiasantacandidasp.org/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Santa Eulália"
+   "bairro": "Vila Santa Eulália",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17277,
@@ -3891,8 +3891,8 @@
     "(11) 2063-6283"
    ],
    "email": "stantonio13@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Carioca"
+   "bairro": "Vila Carioca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17183,
@@ -3918,9 +3918,9 @@
    ],
    "email": "secretarias.stoemidio@hotmail.com",
    "site": "https://paroquiasantoemidio.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Sagrados Corações (SS.CC.)",
-   "bairro": "Vila Prudente"
+   "bairro": "Vila Prudente",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17226,
@@ -3947,9 +3947,9 @@
    ],
    "email": "secretaria@paroquiasjdoipiranga.com.br",
    "site": "https://saojosedoipiranga.com.br/new/",
-   "coord_origem": "arquisp",
    "ordem": "Religiosos de Nossa Senhora de Sion (NDS)",
-   "bairro": "Ipiranga"
+   "bairro": "Ipiranga",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17181,
@@ -3975,8 +3975,8 @@
     "(11) 2341-1886"
    ],
    "email": "parsaojose@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Zelina"
+   "bairro": "Vila Zelina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17247,
@@ -4000,8 +4000,8 @@
     "(11) 2215-2766"
    ],
    "email": "batistaip@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Ipiranga"
+   "bairro": "Ipiranga",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17166,
@@ -4028,9 +4028,9 @@
    ],
    "email": "secretaria@aparecidamoema.org",
    "site": "https://aparecidamoema.org/",
-   "coord_origem": "arquisp",
    "ordem": "Salvatorianos (SDS)",
-   "bairro": "Moema"
+   "bairro": "Moema",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17170,
@@ -4057,8 +4057,8 @@
    ],
    "email": "pnse.secretaria@uol.com.br",
    "site": "https://www.paroquiansesperanca.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Moema"
+   "bairro": "Moema",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17172,
@@ -4084,9 +4084,9 @@
    ],
    "email": "igrejasaude@gmail.com",
    "site": "https://www.senhoradasaude.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Agostinianos Recoletos (OAR)",
-   "bairro": "Vila Mariana"
+   "bairro": "Vila Mariana",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17251,
@@ -4112,8 +4112,8 @@
     "(11) 5588-1227"
    ],
    "email": "obras.snsagracas@uol.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Cidade Vargas"
+   "bairro": "Cidade Vargas",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17249,
@@ -4134,8 +4134,8 @@
     "(11) 5108-9080"
    ],
    "email": "secretariabelem@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Guarani"
+   "bairro": "Vila Guarani",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17193,
@@ -4160,9 +4160,9 @@
     "(11) 2275-0360"
    ],
    "email": "nslourdes.org@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Oblatos da Virgem Maria (OMV)",
-   "bairro": "Planalto Paulista"
+   "bairro": "Planalto Paulista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17241,
@@ -4189,9 +4189,9 @@
    "redes": [
     "https://www.instagram.com/ppsaofranciscodesales/"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Missionários de São Francisco de Sales (MSFS)",
-   "bairro": "Vila Clementino"
+   "bairro": "Vila Clementino",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17262,
@@ -4227,8 +4227,8 @@
     "(11) 2275-6801"
    ],
    "email": "psantarita@terra.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Mirandópolis"
+   "bairro": "Mirandópolis",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17278,
@@ -4253,9 +4253,9 @@
     "(11) 2275-4232"
    ],
    "email": "psterezinha2015@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Missionários de São Francisco de Sales (MSFS)",
-   "bairro": "Saúde"
+   "bairro": "Saúde",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17259,
@@ -4280,9 +4280,9 @@
     "(11) 5571-8214"
    ],
    "email": "psantoivo@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Agostinianos Recoletos (OAR)",
-   "bairro": "Jardim Lusitânia"
+   "bairro": "Jardim Lusitânia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17229,
@@ -4310,9 +4310,9 @@
     "(11) 5576-7960"
    ],
    "email": "paroquiavila@franciscanos.org.br",
-   "coord_origem": "arquisp",
    "ordem": "Franciscanos (OFM)",
-   "bairro": "Vila Clementino"
+   "bairro": "Vila Clementino",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17227,
@@ -4339,8 +4339,8 @@
    ],
    "email": "sjbatistavilaguarani@terra.com.br",
    "site": "https://saojoaobatistavilaguarani.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Guarani"
+   "bairro": "Vila Guarani",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17199,
@@ -4368,9 +4368,9 @@
    ],
    "email": "saojudas@saojudas.org.br",
    "site": "https://saojudas.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Dehonianos (SCJ)",
-   "bairro": "Jabaquara"
+   "bairro": "Jabaquara",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17082,
@@ -4396,8 +4396,8 @@
    ],
    "email": "pegevaristo@gmail.com",
    "site": "https://www.nsenhoraaparecida.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Ester"
+   "bairro": "Jardim Ester",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17094,
@@ -4421,9 +4421,9 @@
     "(11) 3726-2618"
    ],
    "email": "nsradospobres@terra.com.br",
-   "coord_origem": "arquisp",
    "ordem": "Teatinos (CR)",
-   "bairro": "Butantã"
+   "bairro": "Butantã",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17121,
@@ -4447,8 +4447,8 @@
     "(11) 3719-4310"
    ],
    "email": "jorgepierozan@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Continental"
+   "bairro": "Parque Continental",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17107,
@@ -4471,8 +4471,8 @@
     "(11) 3726-2959"
    ],
    "email": "secretaria@stamariagoretti.org.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Gomes"
+   "bairro": "Vila Gomes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17133,
@@ -4497,8 +4497,8 @@
    ],
    "email": "psalbertomagno@hotmail.com",
    "site": "https://paroquiastoalberto.wixsite.com/stoalberto",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Bonfiglioli"
+   "bairro": "Jardim Bonfiglioli",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17135,
@@ -4522,8 +4522,8 @@
    ],
    "email": "paroquiasaopatricio_sp@ig.com.br",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Bonfiglioli"
+   "bairro": "Jardim Bonfiglioli",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17130,
@@ -4550,8 +4550,8 @@
    ],
    "email": "santissima.trindade10@hotmail.com",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Vila São Domingos"
+   "bairro": "Vila São Domingos",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17103,
@@ -4575,8 +4575,8 @@
     "(11) 3768-4308"
    ],
    "email": "paroquiasaofrancisco@uol.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jaguaré"
+   "bairro": "Jaguaré",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17152,
@@ -4600,8 +4600,8 @@
    ],
    "email": "paroqsjop@hotmail.com",
    "site": "https://joseleitos.org.br/paroquia-23/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Sarah"
+   "bairro": "Jardim Sarah",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17098,
@@ -4624,9 +4624,9 @@
     "(11) 3768-2781"
    ],
    "email": "robertocsc@santacruz.g12.br",
-   "coord_origem": "arquisp",
    "ordem": "Congregação de Santa Cruz (CSC)",
-   "bairro": "Jaguaré"
+   "bairro": "Jaguaré",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17148,
@@ -4651,8 +4651,8 @@
     "(11) 3719-5679"
    ],
    "email": "saomateus_lapa@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Esmeralda"
+   "bairro": "Jardim Esmeralda",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17096,
@@ -4678,8 +4678,8 @@
    ],
    "email": "paroquiasaopatricio_sp@ig.com.br",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Rio Pequeno"
+   "bairro": "Rio Pequeno",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17111,
@@ -4702,8 +4702,8 @@
     "(11) 3761-1447"
    ],
    "email": "psthomasmore@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Dalva"
+   "bairro": "Vila Dalva",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17068,
@@ -4727,9 +4727,9 @@
     "(11) 3611-6067"
    ],
    "email": "paroquiacristojovem@hotmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Beneditinos (OSB)",
-   "bairro": "Lapa de Baixo"
+   "bairro": "Lapa de Baixo",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17072,
@@ -4757,8 +4757,8 @@
    ],
    "email": "igreja@cruztorta.org.br",
    "site": "https://cruztorta.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Alto de Pinheiros"
+   "bairro": "Alto de Pinheiros",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17074,
@@ -4780,8 +4780,8 @@
     "(11) 3865-4047"
    ],
    "email": "pe.eliovigo@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Anglo Brasileira"
+   "bairro": "Vila Anglo Brasileira",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17076,
@@ -4809,9 +4809,9 @@
    ],
    "email": "secretaria@nsap-vilabia.com.br/",
    "site": "https://pascomnsapvb.wixsite.com/nsapvilabeatriz",
-   "coord_origem": "arquisp",
    "observacao": "A ficha cita Pe. José Edson de Santana Barreto; o texto da página cita Pe. Sergio Lucas como pároco atual.",
-   "bairro": "Alto de Pinheiros"
+   "bairro": "Alto de Pinheiros",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17119,
@@ -4835,8 +4835,8 @@
     "(11) 3021-0393"
    ],
    "email": "srainhadapaz@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Ida"
+   "bairro": "Vila Ida",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17084,
@@ -4863,9 +4863,9 @@
    ],
    "email": "nsralapa@uol.com.br",
    "site": "http://nossasenhoradalapa.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Agostinianos Recoletos (OAR)",
-   "bairro": "Lapa"
+   "bairro": "Lapa",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17090,
@@ -4892,8 +4892,8 @@
    ],
    "email": "nsrafatima@uol.com.br",
    "site": "https://www.nsrafatima.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Leopoldina"
+   "bairro": "Vila Leopoldina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17109,
@@ -4919,8 +4919,8 @@
    ],
    "email": "parostoestevaorei@hotmail.com",
    "site": "https://pnslourdes.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Hamburguesa"
+   "bairro": "Vila Hamburguesa",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17092,
@@ -4948,8 +4948,8 @@
    ],
    "email": "paroquiansmonteserrat@gmail.com",
    "site": "https://www.nsmonteserrate.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Pinheiros"
+   "bairro": "Pinheiros",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17138,
@@ -4972,8 +4972,8 @@
     "(11) 3644-8327"
    ],
    "email": "parostoestevaorei@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Anastácio"
+   "bairro": "Vila Anastácio",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17105,
@@ -4997,8 +4997,8 @@
     "(11) 3865-1727"
    ],
    "email": "ssecretariasvp@terra.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Ipojuca"
+   "bairro": "Vila Ipojuca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17153,
@@ -5024,9 +5024,9 @@
    ],
    "email": "dombosco_secretaria@hotmail.com",
    "site": "http://www.paroquiadombosco.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Salesianos (SDB)",
-   "bairro": "Vila Leopoldina"
+   "bairro": "Vila Leopoldina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17101,
@@ -5051,8 +5051,8 @@
     "(11) 3862-1616"
    ],
    "email": "psjmvianney@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Água Branca"
+   "bairro": "Água Branca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17113,
@@ -5077,9 +5077,9 @@
     "(11) 3586-3270"
    ],
    "email": "pspedrolapa@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Rogacionistas (RCJ)",
-   "bairro": "Central Parque"
+   "bairro": "Central Parque",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17070,
@@ -5103,9 +5103,9 @@
     "(11) 3911-1038"
    ],
    "email": "cristoreibritania@ig.com.br",
-   "coord_origem": "arquisp",
    "ordem": "Rogacionistas (RCJ)",
-   "bairro": "Jardim Britânia"
+   "bairro": "Jardim Britânia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17078,
@@ -5130,8 +5130,8 @@
     "(11) 3904-5420"
    ],
    "email": "nsrauxiliadora@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Pirituba"
+   "bairro": "Pirituba",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17080,
@@ -5157,9 +5157,9 @@
    ],
    "email": "contato@paroquiaassuncao.com.br",
    "site": "https://paroquiaassuncao.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Valombrosanos (OSB Vall.)",
-   "bairro": "Jardim Felicidade"
+   "bairro": "Jardim Felicidade",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17087,
@@ -5176,8 +5176,8 @@
     "(11) 3911-1595"
    ],
    "email": "nsgracas.morrodoce@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Anhanguera"
+   "bairro": "Jardim Anhanguera",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17115,
@@ -5202,8 +5202,8 @@
    ],
    "email": "paroquianossasenhoradolibano@bol.com.br",
    "site": "https://igrejanossasenhoradolibano.blogspot.com/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Líbano"
+   "bairro": "Jardim Líbano",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17123,
@@ -5226,8 +5226,8 @@
     "(11) 3904-6072"
    ],
    "email": "santadomitila2@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Parque São Domingos"
+   "bairro": "Parque São Domingos",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17125,
@@ -5250,8 +5250,8 @@
     "(11) 3904-1962"
    ],
    "email": "geralvictor@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Jaguari"
+   "bairro": "Vila Jaguari",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17127,
@@ -5276,8 +5276,8 @@
     "(11) 3904-5863"
    ],
    "email": "padroeira.monica@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Santa Mônica"
+   "bairro": "Jardim Santa Mônica",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17129,
@@ -5300,8 +5300,8 @@
     "(11) 3904-4376"
    ],
    "email": "psterezinha@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Regina"
+   "bairro": "Jardim Regina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17140,
@@ -5327,8 +5327,8 @@
    ],
    "email": "saodomingoss@yahoo.com.br",
    "site": "http://www.paroquiasaodomingossavio.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Parque São Domingos"
+   "bairro": "Parque São Domingos",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17155,
@@ -5351,8 +5351,8 @@
     "(11) 3906-8873"
    ],
    "email": "paroquiasaojose.pirituba@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Monte Alegre"
+   "bairro": "Jardim Monte Alegre",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17146,
@@ -5378,8 +5378,8 @@
    ],
    "email": "parsjoaobatista.mangalot@yahoo.com.br",
    "site": "https://parsjoaobatistamangalot.blogspot.com/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Mangalot"
+   "bairro": "Vila Mangalot",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17154,
@@ -5402,8 +5402,8 @@
     "(11) 3904-4960"
    ],
    "email": "psj.gualberto@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Jaraguá"
+   "bairro": "Jardim Jaraguá",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17412,
@@ -5428,8 +5428,8 @@
    ],
    "email": "secretaria@paroquiansaparecidasmatias.com.br",
    "site": "http://www.paroquiansaparecidasmatias.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Lauzane Paulista"
+   "bairro": "Lauzane Paulista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17410,
@@ -5455,8 +5455,8 @@
    ],
    "email": "aparecida.vilaalbertina@hotmail.com",
    "site": "http://www.avozdaaparecida.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Albertina"
+   "bairro": "Vila Albertina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17399,
@@ -5480,9 +5480,9 @@
    ],
    "email": "paroquianspenhaperi@gmail.com",
    "site": "http://www.paroquianspenha.org/",
-   "coord_origem": "arquisp",
    "ordem": "Missionários da Consolata (IMC)",
-   "bairro": "Jardim Peri"
+   "bairro": "Jardim Peri",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17402,
@@ -5507,9 +5507,9 @@
    ],
    "email": "is.cruz@ig.com.br",
    "site": "http://www.psantacruz.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Servos da Caridade (Guanelianos)",
-   "bairro": "Jardim Peri"
+   "bairro": "Jardim Peri",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17414,
@@ -5534,8 +5534,8 @@
    ],
    "email": "paroquiasantaineslauzane@gmail.com",
    "site": "https://www.paroquiasantaineslauzane.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Lauzane Paulista"
+   "bairro": "Lauzane Paulista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17392,
@@ -5560,8 +5560,8 @@
    ],
    "email": "pstarosadelima@gmail.com",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Leonor Mendes de Barros"
+   "bairro": "Jardim Leonor Mendes de Barros",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17406,
@@ -5586,9 +5586,9 @@
     "(11) 2238-6341"
    ],
    "email": "santoantoniodolausanne@gmail.com",
-   "coord_origem": "arquisp",
    "observacao": "Nome completo do pároco não informado (\"Padre Gabriel\").",
-   "bairro": "Lauzane Paulista"
+   "bairro": "Lauzane Paulista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17404,
@@ -5613,8 +5613,8 @@
     "(11) 2232-4864"
    ],
    "email": "psabancarios@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Mandaqui"
+   "bairro": "Parque Mandaqui",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17408,
@@ -5640,8 +5640,8 @@
     "(11) 2978-3237"
    ],
    "email": "saojosemandaqui@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Mandaqui"
+   "bairro": "Mandaqui",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17396,
@@ -5667,9 +5667,9 @@
    ],
    "email": "saomarcos@gmail.com",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
    "ordem": "Missionários da Consolata (IMC)",
-   "bairro": "Vila Santos"
+   "bairro": "Vila Santos",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17394,
@@ -5695,8 +5695,8 @@
    ],
    "email": "secretariasaopedro1@hotmail.com",
    "site": "https://igrejasaopedrodotremembe.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Albertina"
+   "bairro": "Vila Albertina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17416,
@@ -5719,8 +5719,8 @@
     "(11) 3981-1983"
    ],
    "email": "anlisilva@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Imirim"
+   "bairro": "Imirim",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17436,
@@ -5744,8 +5744,8 @@
     "(11) 2203-6185"
    ],
    "email": "paroquia.meninojesus@terra.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Tucuruvi"
+   "bairro": "Tucuruvi",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17434,
@@ -5771,8 +5771,8 @@
    ],
    "email": "secretaria@nossaluz.com.br",
    "site": "http://www.nossaluz.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Gustavo"
+   "bairro": "Vila Gustavo",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17432,
@@ -5796,8 +5796,8 @@
     "(11) 2931-6720"
    ],
    "email": "nsdneves@uol.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Vitória"
+   "bairro": "Parque Vitória",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17426,
@@ -5823,8 +5823,8 @@
    ],
    "email": "paroquiansloreto@uol.com.br",
    "site": "http://www.nsloreto.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Medeiros"
+   "bairro": "Vila Medeiros",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17421,
@@ -5850,8 +5850,8 @@
    ],
    "email": "paroquia.nsprazeres@yahoo.com.br",
    "site": "https://www.nsprazeres.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Parada Inglesa"
+   "bairro": "Parada Inglesa",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17441,
@@ -5876,8 +5876,8 @@
    ],
    "email": "capelasantoexpedito@terra.com.br",
    "site": "http://www.capelasantoexpedito.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Vitória"
+   "bairro": "Parque Vitória",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17439,
@@ -5902,8 +5902,8 @@
    ],
    "email": "secretaria@paroquiajoanadarc.com.br",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim França"
+   "bairro": "Jardim França",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17428,
@@ -5927,8 +5927,8 @@
     "(11) 2976-1267"
    ],
    "email": "paroquiasantaluzia10@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Água Fria"
+   "bairro": "Água Fria",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17424,
@@ -5953,8 +5953,8 @@
    ],
    "email": "psterezinhajac@gmail.com",
    "site": "http://www.sterezinhajac.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Jaçanã"
+   "bairro": "Jaçanã",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17438,
@@ -5975,8 +5975,8 @@
     "(11) 2267-5390"
    ],
    "email": "santoantoniotucuruvi@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Tucuruvi"
+   "bairro": "Tucuruvi",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17430,
@@ -6001,8 +6001,8 @@
    ],
    "email": "paroquiasaocamilo@hotmail.com",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Nivi"
+   "bairro": "Vila Nivi",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17418,
@@ -6028,8 +6028,8 @@
    ],
    "email": "paroquiasaodomingossavio@hotmail.com",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Vitório Mazzei"
+   "bairro": "Vila Vitório Mazzei",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17290,
@@ -6054,8 +6054,8 @@
    ],
    "email": "paroquia@nsaparecidajsp.com.br",
    "site": "https://nsaparecidajsp.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim São Paulo"
+   "bairro": "Jardim São Paulo",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17307,
@@ -6080,9 +6080,9 @@
    ],
    "email": "parconsolatasp@ig.com.br",
    "site": "https://consolatasp.com.br/site/",
-   "coord_origem": "arquisp",
    "ordem": "Missionários da Consolata (IMC)",
-   "bairro": "Jardim São Bento"
+   "bairro": "Jardim São Bento",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17311,
@@ -6109,9 +6109,9 @@
    ],
    "email": "secretaria@nsrasalette.org.br",
    "site": "http://www.nsrasalette.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Missionários Saletinos (MS)",
-   "bairro": "Santana"
+   "bairro": "Santana",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17294,
@@ -6136,8 +6136,8 @@
     "(11) 3966-3427"
    ],
    "email": "nsradores@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Baruel"
+   "bairro": "Vila Baruel",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17287,
@@ -6162,8 +6162,8 @@
     "(11) 2256-5427"
    ],
    "email": "inossasenhoradefatimaimirim@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Imirim"
+   "bairro": "Imirim",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17298,
@@ -6187,8 +6187,8 @@
     "(11) 3857-5051"
    ],
    "email": "rainha_santaisabel@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Bandeirantes"
+   "bairro": "Vila Bandeirantes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17309,
@@ -6216,9 +6216,9 @@
    ],
    "email": "secretaria@paroquiasantana.org.br",
    "site": "https://paroquiasantana.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Missionários Saletinos (MS)",
-   "bairro": "Santana"
+   "bairro": "Santana",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17313,
@@ -6245,8 +6245,8 @@
    ],
    "email": "contato@paroquiasantateresinha.com.br",
    "site": "https://paroquiasantateresinha.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Santana"
+   "bairro": "Santana",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17315,
@@ -6271,8 +6271,8 @@
     "(11) 2239-9612"
    ],
    "email": "trindade@acessabrasil.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Celeste"
+   "bairro": "Vila Celeste",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17302,
@@ -6296,8 +6296,8 @@
     "(11) 3858-5173"
    ],
    "email": "pascompsfpsb@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Peruche"
+   "bairro": "Parque Peruche",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17304,
@@ -6322,9 +6322,9 @@
     "(11) 2950-8842"
    ],
    "email": "saojoseoperario19@gmail.com",
-   "coord_origem": "arquisp",
    "ordem": "Missionários da Consolata (IMC)",
-   "bairro": "Santa Teresinha"
+   "bairro": "Santa Teresinha",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17300,
@@ -6349,8 +6349,8 @@
     "(11) 3965-4027"
    ],
    "email": "psjevangelistacv@itelefonica.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Casa Verde"
+   "bairro": "Casa Verde",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17374,
@@ -6376,8 +6376,8 @@
    ],
    "email": "paroquianatividadedosenhor@yahoo.com.br",
    "site": "http://paroquianatividadedosenhor.com/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Fontalis"
+   "bairro": "Jardim Fontalis",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17388,
@@ -6403,8 +6403,8 @@
    ],
    "email": "pnsaparecida.secretaria@gmail.com",
    "site": "http://www.pnsaparecida.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Edu Chaves"
+   "bairro": "Parque Edu Chaves",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17370,
@@ -6428,8 +6428,8 @@
     "(11) 2989-9035"
    ],
    "email": "nossasenhoradalivracao.paroquia@yahoo.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Brasil"
+   "bairro": "Jardim Brasil",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17378,
@@ -6451,8 +6451,8 @@
    ],
    "email": "senhorapiedade@hotmail.com",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Francisco Mendes"
+   "bairro": "Jardim Francisco Mendes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17368,
@@ -6477,8 +6477,8 @@
    ],
    "email": "fatimatremembe@yahoo.com.br",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Albertina"
+   "bairro": "Vila Albertina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17384,
@@ -6514,9 +6514,9 @@
    "redes": [
     "https://www.instagram.com/paroqsradocarmo/"
    ],
-   "coord_origem": "arquisp",
    "ordem": "Missionários Saletinos (MS)",
-   "bairro": "Vila Paulistana"
+   "bairro": "Vila Paulistana",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17372,
@@ -6537,8 +6537,8 @@
     "(11) 2995-9161"
    ],
    "email": "paroquiasaopatricio_sp@ig.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Portal I e II"
+   "bairro": "Jardim Portal I e II",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17386,
@@ -6560,8 +6560,8 @@
    ],
    "email": "santoantoniojacana@gmail.com",
    "site": "http://www.padroeirodamazzei.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Nova Mazzei"
+   "bairro": "Vila Nova Mazzei",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17382,
@@ -6588,9 +6588,9 @@
    ],
    "email": "paroquiasb@outlook.com",
    "site": "http://paroquiasaobenedito.org.br/newsite/",
-   "coord_origem": "arquisp",
    "ordem": "Josefinos de Murialdo (CSJ)",
-   "bairro": "Vila Nova Carolina"
+   "bairro": "Vila Nova Carolina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17380,
@@ -6616,8 +6616,8 @@
    ],
    "email": "paroquiagabriel@uol.com.br",
    "site": "http://paroquiasaogabriel.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Casa de Pedra"
+   "bairro": "Parque Casa de Pedra",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17376,
@@ -6644,8 +6644,8 @@
    ],
    "email": "psjoseoperario@uol.com.br",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Nova Galvão"
+   "bairro": "Vila Nova Galvão",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17389,
@@ -6669,8 +6669,8 @@
     "(11) 2241-8986"
    ],
    "email": "saoluizgonzagaparoquia@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jaçanã"
+   "bairro": "Jaçanã",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17319,
@@ -6694,8 +6694,8 @@
     "(11) 2901-6772"
    ],
    "email": "paroquia.jesusnohorto@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Guilherme"
+   "bairro": "Vila Guilherme",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17357,
@@ -6721,8 +6721,8 @@
    ],
    "email": "nossaboaviagem@gmail.com",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
-   "bairro": "Parque Novo Mundo"
+   "bairro": "Parque Novo Mundo",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17327,
@@ -6747,8 +6747,8 @@
    ],
    "email": "paroquiasaopatricio_sp@ig.com.br",
    "site": "https://www.paroquiaanunciacao.net/index.html",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Guilherme"
+   "bairro": "Vila Guilherme",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17359,
@@ -6774,9 +6774,9 @@
    ],
    "email": "secretaria@candelaria.org.br",
    "site": "http://www.candelaria.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Dehonianos (SCJ)",
-   "bairro": "Vila Maria"
+   "bairro": "Vila Maria",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17323,
@@ -6802,9 +6802,9 @@
    ],
    "email": "pfatimavs@ig.com.br",
    "site": "https://pnsfatimavilasabrina.webnode.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Oblatos de São José (OSJ)",
-   "bairro": "Vila Sabrina"
+   "bairro": "Vila Sabrina",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17355,
@@ -6830,9 +6830,9 @@
    ],
    "email": "santarita.pnm@outlook.com",
    "site": "https://www.santaritaosa.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Agostinianos (OSA)",
-   "bairro": "Parque Novo Mundo"
+   "bairro": "Parque Novo Mundo",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17361,
@@ -6858,8 +6858,8 @@
    ],
    "email": "secretaria@paroquiasantazita.org.br",
    "site": "https://www.paroquiasantazita.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Maria Alta"
+   "bairro": "Vila Maria Alta",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17363,
@@ -6880,8 +6880,8 @@
     "(11) 2931-6468"
    ],
    "email": "paroquiastoantoniolisboa@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Ede"
+   "bairro": "Vila Ede",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17325,
@@ -6901,8 +6901,8 @@
     "(11) 2949-7086"
    ],
    "email": "paroquiafranciscoxavier@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Japão"
+   "bairro": "Jardim Japão",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17321,
@@ -6930,9 +6930,9 @@
    ],
    "email": "paroquiasaojose-missionarios@uol.com.br",
    "site": "http://www.saojose-missionarios.com/",
-   "coord_origem": "arquisp",
    "ordem": "Missionários de São José",
-   "bairro": "Jardim Guança"
+   "bairro": "Jardim Guança",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17317,
@@ -6957,8 +6957,8 @@
    ],
    "email": "psaopauloapostolo.resa@gmail.com",
    "site": "http://www.paroquiasaopauloapostolo.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Isolina Mazzei"
+   "bairro": "Vila Isolina Mazzei",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17364,
@@ -6982,8 +6982,8 @@
     "(11) 2901-7346"
    ],
    "email": "paroquiasaosebastiao.saosebast@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Guilherme"
+   "bairro": "Vila Guilherme",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17544,
@@ -7010,8 +7010,8 @@
    ],
    "email": "corimapuc@osite.com.br",
    "site": "https://capelapuc.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Perdizes"
+   "bairro": "Perdizes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17541,
@@ -7038,9 +7038,9 @@
    ],
    "email": "pascom.imaculadosp@gmail.com",
    "site": "http://igrejacoracaodemaria.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Missionários Claretianos",
-   "bairro": "Vila Buarque"
+   "bairro": "Vila Buarque",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17528,
@@ -7067,8 +7067,8 @@
    ],
    "email": "contato@achiropita.org.br",
    "site": "http://www.achiropita.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Bela Vista"
+   "bairro": "Bela Vista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17542,
@@ -7091,8 +7091,8 @@
    "telefones": [
     "(11) 3106-8119"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Liberdade"
+   "bairro": "Liberdade",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17493,
@@ -7119,8 +7119,8 @@
    ],
    "email": "psantaifigenia203@gmail.com",
    "site": "http://www.nsconceicaostaifigenia.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Santa Efigênia"
+   "bairro": "Santa Efigênia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17508,
@@ -7147,8 +7147,8 @@
    ],
    "email": "con.solacao@hotmail.com",
    "site": "https://www.igrejadaconsolacao.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Consolação"
+   "bairro": "Consolação",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17495,
@@ -7175,8 +7175,8 @@
    ],
    "email": "paroquia@missaonspaz.com.br",
    "site": "https://missaonspaz.org/paroquia-nsa-da-paz/",
-   "coord_origem": "arquisp",
-   "bairro": "Liberdade"
+   "bairro": "Liberdade",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17532,
@@ -7201,8 +7201,8 @@
     "(11) 3675-3004"
    ],
    "email": "igrejanossasenhoradelourdes@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Pompéia"
+   "bairro": "Vila Pompéia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17525,
@@ -7228,9 +7228,9 @@
    ],
    "email": "secretaria@basilicadocarmo.org.br",
    "site": "https://basilicadocarmo.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Carmelitas (O.Carm)",
-   "bairro": "Bela Vista"
+   "bairro": "Bela Vista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17511,
@@ -7256,9 +7256,9 @@
    ],
    "email": "secretaria@igrejadapompeia.com.br",
    "site": "http://igrejadapompeia.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Camilianos (MI)",
-   "bairro": "Vila Pompéia"
+   "bairro": "Vila Pompéia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17497,
@@ -7285,8 +7285,8 @@
    ],
    "email": "paroquia@missaonspaz.com.br",
    "site": "https://missaonspaz.org/paroquia-italiana/",
-   "coord_origem": "arquisp",
-   "bairro": "Liberdade"
+   "bairro": "Liberdade",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17516,
@@ -7309,8 +7309,8 @@
    "telefones": [
     "(11) 3106-8119"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Liberdade"
+   "bairro": "Liberdade",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17543,
@@ -7337,8 +7337,8 @@
    ],
    "email": "corimapuc@osite.com.br",
    "site": "https://capelapuc.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Perdizes"
+   "bairro": "Perdizes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17498,
@@ -7365,8 +7365,8 @@
    ],
    "email": "paroquia@missaonspaz.com.br",
    "site": "https://missaonspaz.org/paroquia-latino-americana/",
-   "coord_origem": "arquisp",
-   "bairro": "Liberdade"
+   "bairro": "Liberdade",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17530,
@@ -7392,8 +7392,8 @@
    ],
    "email": "contato@paroquiasantacecillia.com.br",
    "site": "https://paroquiasantacecilia.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Santa Cecília"
+   "bairro": "Santa Cecília",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17537,
@@ -7421,9 +7421,9 @@
    ],
    "email": "secretaria@santarosadelimaperdizes.com.br",
    "site": "https://santarosaperdizes.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Dominicanos (OP)",
-   "bairro": "Perdizes"
+   "bairro": "Perdizes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17535,
@@ -7451,9 +7451,9 @@
    ],
    "email": "sdperdizes@hotmail.com",
    "site": "https://www.igrejasaodomingos-perdizes.ong.br/",
-   "coord_origem": "arquisp",
    "ordem": "Dominicanos (OP)",
-   "bairro": "Perdizes"
+   "bairro": "Perdizes",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17513,
@@ -7481,9 +7481,9 @@
    ],
    "email": "santuariosf@franciscanos.org.br",
    "site": "https://franciscanos.org.br/quemsomos/ondestamos/fraternidade-sao-francisco-sao-paulo/#gsc.tab=0",
-   "coord_origem": "arquisp",
    "ordem": "Franciscanos (OFM)",
-   "bairro": "Sé"
+   "bairro": "Sé",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17523,
@@ -7511,8 +7511,8 @@
    ],
    "email": "psgeraldoperdizes@ig.com.br",
    "site": "https://paroquiasaogeraldo.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Barra Funda"
+   "bairro": "Barra Funda",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17643,
@@ -7539,8 +7539,8 @@
    ],
    "email": "pbomjesus1818@gmail.com",
    "site": "https://paroquiabomjesusdobras.wordpress.com/",
-   "coord_origem": "arquisp",
-   "bairro": "Brás"
+   "bairro": "Brás",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17623,
@@ -7565,9 +7565,9 @@
    ],
    "email": "paroquia@auxiliadora.org.br",
    "site": "http://www.auxiliadora.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Salesianos (SDB)",
-   "bairro": "Bom Retiro"
+   "bairro": "Bom Retiro",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17624,
@@ -7593,8 +7593,8 @@
    "redes": [
     "https://www.facebook.com/paroquiansangustias"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Várzea da Barra Funda"
+   "bairro": "Várzea da Barra Funda",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17642,
@@ -7620,8 +7620,8 @@
    ],
    "email": "casaluce@casaluce.com.br",
    "site": "http://www.casaluce.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Brás"
+   "bairro": "Brás",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17591,
@@ -7650,8 +7650,8 @@
    ],
    "email": "paroquia@pskd.org.br",
    "site": "https://pskd.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Bom Retiro"
+   "bairro": "Bom Retiro",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17629,
@@ -7678,9 +7678,9 @@
    ],
    "email": "secretaria@santuariodasalmas.com.br",
    "site": "https://santuariodasalmas.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Missionários do Sagrado Coração (MSC)",
-   "bairro": "Luz"
+   "bairro": "Luz",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17626,
@@ -7706,9 +7706,9 @@
    ],
    "email": "scj@salesianos.com.br",
    "site": "https://salesianossp.org.br/parscjsp/",
-   "coord_origem": "arquisp",
    "ordem": "Salesianos (SDB)",
-   "bairro": "Campos Elíseos"
+   "bairro": "Campos Elíseos",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17639,
@@ -7743,8 +7743,8 @@
    "redes": [
     "https://www.facebook.com/ParoquiaSantaFranciscaXavierCabrini/"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Campos Elíseos"
+   "bairro": "Campos Elíseos",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17631,
@@ -7769,8 +7769,8 @@
     "(11) 3392-6090"
    ],
    "email": "santoantoniobarrafunda@uol.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Barra Funda"
+   "bairro": "Barra Funda",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17633,
@@ -7797,9 +7797,9 @@
    ],
    "email": "paroquiasantoantoniodopari@gmail.com",
    "site": "https://franciscanos.org.br/quemsomos/ondestamos/fraternidade-santo-antonio-do-pari-sao-paulo/#gsc.tab=0",
-   "coord_origem": "arquisp",
    "ordem": "Franciscanos (OFM)",
-   "bairro": "Canindé"
+   "bairro": "Canindé",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17634,
@@ -7825,8 +7825,8 @@
     "(11) 98990-6890 – WhatsApp"
    ],
    "email": "mailto:parstoeduardo@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Bom Retiro"
+   "bairro": "Bom Retiro",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17637,
@@ -7855,8 +7855,8 @@
    ],
    "email": "saocristovaoluz@gmail.com",
    "site": "https://www.saocristovaoluzsp.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Luz"
+   "bairro": "Luz",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17644,
@@ -7884,8 +7884,8 @@
    ],
    "email": "secretaria@sangennaro.org.br",
    "site": "https://paroquiasangennaro.org/",
-   "coord_origem": "arquisp",
-   "bairro": "Mooca"
+   "bairro": "Mooca",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17645,
@@ -7912,8 +7912,8 @@
    ],
    "email": "paroquiasaovito@hotmail.com",
    "site": "https://paroquiasaovito.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Brás"
+   "bairro": "Brás",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17619,
@@ -7939,8 +7939,8 @@
    ],
    "email": "igrejadivinoespiritosto@hotmail.com",
    "site": "http://igrejadivinoespiritosanto.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Consolação"
+   "bairro": "Consolação",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17613,
@@ -7965,8 +7965,8 @@
    ],
    "email": "paroquiaimaculadaconceicao@uol.com.br",
    "site": "https://www.imaculadasp.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Bela Vista"
+   "bairro": "Bela Vista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17587,
@@ -7990,8 +7990,8 @@
    ],
    "email": "secretaria@nsdocarmo.com.br",
    "site": "https://www.nsdocarmo.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Aclimação"
+   "bairro": "Aclimação",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17617,
@@ -8018,9 +8018,9 @@
    ],
    "email": "santuario@fatima.com.br",
    "site": "http://fatima.com.br/web/",
-   "coord_origem": "arquisp",
    "ordem": "Terceira Ordem Regular de São Francisco (TOR)",
-   "bairro": "Sumaré"
+   "bairro": "Sumaré",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17590,
@@ -8051,8 +8051,8 @@
    "redes": [
     "https://www.instagram.com/nsremediossp/"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Aclimação"
+   "bairro": "Aclimação",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17597,
@@ -8077,8 +8077,8 @@
     "(11) 5579-2321"
    ],
    "email": "sanktbonifatius@hotmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Mariana"
+   "bairro": "Vila Mariana",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17599,
@@ -8107,8 +8107,8 @@
    ],
    "email": "paroquiasantagenerosa@gmail.com",
    "site": "https://paroquiasantagenerosa.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Paraíso"
+   "bairro": "Paraíso",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17593,
@@ -8136,8 +8136,8 @@
    "redes": [
     "https://www.facebook.com/paroquiamargaridamaria"
    ],
-   "coord_origem": "arquisp",
-   "bairro": "Cambuci"
+   "bairro": "Cambuci",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17601,
@@ -8163,9 +8163,9 @@
    ],
    "email": "santaritavm@uol.com.br",
    "site": "http://www.iparoquia.com/paroquia/index.php?id==QTO",
-   "coord_origem": "arquisp",
    "ordem": "Padres Agostinianos",
-   "bairro": "Vila Mariana"
+   "bairro": "Vila Mariana",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17621,
@@ -8193,9 +8193,9 @@
    ],
    "email": "teresa.lisieux@gmail.com",
    "site": "https://www.santateresinhahigienopolis.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Carmelitas Descalços (OCD)",
-   "bairro": "Higienópolis"
+   "bairro": "Higienópolis",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17607,
@@ -8221,9 +8221,9 @@
    ],
    "email": "paroquiasantoagostinho@outlook.com",
    "site": "https://www.osabrasil.org/",
-   "coord_origem": "arquisp",
    "ordem": "Ordem Agostiniana",
-   "bairro": "Aclimação"
+   "bairro": "Aclimação",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17609,
@@ -8250,9 +8250,9 @@
    ],
    "email": "sec_inacio@hotmail.com",
    "site": "https://santoinaciosp.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Padres Paulinos",
-   "bairro": "Vila Mariana"
+   "bairro": "Vila Mariana",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17604,
@@ -8277,8 +8277,8 @@
     "(11) 3884-4695"
    ],
    "email": "santissimosecretaria@terra.com.br",
-   "coord_origem": "arquisp",
-   "bairro": "Paraíso"
+   "bairro": "Paraíso",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17595,
@@ -8303,8 +8303,8 @@
    ],
    "email": "saojoaquimdocambuci@gmail.com.br",
    "site": "http://saojoaquim.nsgloria.net/",
-   "coord_origem": "arquisp",
-   "bairro": "Cambuci"
+   "bairro": "Cambuci",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17614,
@@ -8330,9 +8330,9 @@
    ],
    "email": "secretaria@saoluis.org.br",
    "site": "http://www.saoluis.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Jesuítas (SJ)",
-   "bairro": "Bela Vista"
+   "bairro": "Bela Vista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17478,
@@ -8359,9 +8359,9 @@
    ],
    "email": "pqans@bol.com.br",
    "site": "http://www.paroquiadaassuncao.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Assuncionistas",
-   "bairro": "Jardim Paulista"
+   "bairro": "Jardim Paulista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17489,
@@ -8389,8 +8389,8 @@
    ],
    "email": "faleconosco@divinosalvador.com.br",
    "site": "https://divinosalvador.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Olímpia"
+   "bairro": "Vila Olímpia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17476,
@@ -8424,9 +8424,9 @@
    ],
    "email": "secretaria@paroquiamaedaigreja.com",
    "site": "https://paroquiamaedaigrejasp.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Oblatos de Maria Imaculada (OMI)",
-   "bairro": "Jardim Paulista"
+   "bairro": "Jardim Paulista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17457,
@@ -8453,8 +8453,8 @@
    ],
    "email": "nsbrasil@nossasenhoradobrasil.com.br",
    "site": "http://www.nossasenhoradobrasil.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim América"
+   "bairro": "Jardim América",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17487,
@@ -8481,9 +8481,9 @@
    ],
    "email": "meuperpetuosocorro@gmail.com",
    "site": "https://paroquiaperpetuosocorro.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Redentoristas (C.Ss.R.)",
-   "bairro": "Jardim Paulistano"
+   "bairro": "Jardim Paulistano",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17470,
@@ -8509,8 +8509,8 @@
    ],
    "email": "interxiao@gmail.com",
    "site": "http://www.missaocatolicachinesa.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Olímpia"
+   "bairro": "Vila Olímpia",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17474,
@@ -8536,8 +8536,8 @@
    ],
    "email": "secretaria@paroquiasantamariamadalena.org.br",
    "site": "https://paroquiavilamadalena.org.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Madalena"
+   "bairro": "Vila Madalena",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17485,
@@ -8564,9 +8564,9 @@
    ],
    "email": "secsantateresa@uol.com.br",
    "site": "https://paroquiasantateresa.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Carmelitas (O.Carm)",
-   "bairro": "Itaim Bibi"
+   "bairro": "Itaim Bibi",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17458,
@@ -8592,8 +8592,8 @@
    ],
    "email": "contato@paroquiabomjesusdospassos.com.br",
    "site": "http://www.paroquiabomjesusdospassos.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim América"
+   "bairro": "Jardim América",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17483,
@@ -8617,8 +8617,8 @@
     "(11) 3842-0935"
    ],
    "email": "saodimasvnc@gmail.com",
-   "coord_origem": "arquisp",
-   "bairro": "Vila Nova Conceição"
+   "bairro": "Vila Nova Conceição",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17481,
@@ -8645,8 +8645,8 @@
    ],
    "email": "igrejasaogabriel@uol.com.br",
    "site": "https://paroquiasaogabrielarcanjo.com.br/",
-   "coord_origem": "arquisp",
-   "bairro": "Jardim Paulista"
+   "bairro": "Jardim Paulista",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17462,
@@ -8674,9 +8674,9 @@
    ],
    "email": "igrejasaojose@saojosedojardimeuropa.com.br",
    "site": "https://saojosedojardimeuropa.com.br/",
-   "coord_origem": "arquisp",
    "ordem": "Premonstratenses (O.Praem.)",
-   "bairro": "Jardim Europa"
+   "bairro": "Jardim Europa",
+   "coord_origem": "arquisp"
   },
   {
    "id": 17472,
@@ -8704,9 +8704,9 @@
    ],
    "email": "secretaria@paroquiadocalvario.org.br",
    "site": "https://paroquiadocalvario.org.br/",
-   "coord_origem": "arquisp",
    "ordem": "Passionistas",
-   "bairro": "Pinheiros"
+   "bairro": "Pinheiros",
+   "coord_origem": "arquisp"
   }
  ]
 }
