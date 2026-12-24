@@ -21,22 +21,18 @@ Os dados são coletados direto do site da Arquidiocese
 
 Páginas que não mudaram desde a última coleta não são baixadas de novo.
 
-## Atualização semanal
+## Atualização semanal e publicação
 
 O workflow `.github/workflows/atualizar-e-publicar.yml` roda toda segunda-feira
-às 06:23 (horário de Brasília), executa a coleta, faz commit se algo mudou e
-publica o site no GitHub Pages. Também dá para rodar na mão em
+às 06:23 (horário de Brasília), executa a coleta e faz commit se algo mudou.
+Também dá para rodar na mão em
 **Actions → Atualizar dados e publicar site → Run workflow**.
 
-### Para ativar (uma vez só)
-
-1. Leve estes arquivos para a branch `main` (merge do pull request).
-2. Em **Settings → Pages**, em *Build and deployment → Source*, escolha
-   **GitHub Actions**.
-3. Em **Settings → Actions → General → Workflow permissions**, marque
-   **Read and write permissions** (para o robô salvar os dados novos).
-4. Rode o workflow uma vez em **Actions**. O endereço do site aparece no
-   resumo da execução (algo como `https://enzotabuchii.github.io/paroquias-sp-site/`).
+O site é publicado pela Vercel (projeto `paroquias-sp`), ligada a este
+repositório: cada push no branch de produção, inclusive o commit semanal dos
+dados, gera um deploy novo. O `vercel.json` serve o site como estático, sem
+build, e o `.vercelignore` deixa de fora o script de coleta e o
+`requirements.txt`, para a Vercel não tratar o projeto como app Python.
 
 ## Rodar localmente
 

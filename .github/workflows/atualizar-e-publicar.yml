@@ -9,13 +9,9 @@ on:
         description: "Baixar todas as páginas de novo (ignorar cache)"
         type: boolean
         default: false
-  push:
-    branches: [main]
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: paroquias
@@ -23,7 +19,6 @@ concurrency:
 
 jobs:
   atualizar:
-    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -48,25 +43,3 @@ jobs:
             git reset -q --hard
           fi
 
-  publicar:
-    needs: atualizar
-    if: always() && needs.atualizar.result != 'failure' && needs.atualizar.result != 'cancelled'
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref }}
-      - name: Montar pasta do site
-        run: |
-          mkdir _site
-          cp -r index.html assets data _site/
-          rm -f _site/data/geocache.json _site/data/complementos.json
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@v4
